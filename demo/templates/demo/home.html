@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MVC Demo</title>
+</head>
+<body>
+
+<h1>Django MVC Demo</h1>
+
+<form method="POST" action="{% url 'submit_form' %}">
+    {% csrf_token %}
+
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Message: <textarea name="message"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
